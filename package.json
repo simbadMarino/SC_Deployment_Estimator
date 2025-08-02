@@ -1,0 +1,14 @@
+{
+  "name": "tron_sc_deploy_estimator",
+  "version": "0.0.1",
+  "description": "Minimal TRON Contract estimation script",
+  "main": "index.js",
+  "author": "simbadMarino <cctechmx@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "bun": "^1.2.19",
+    "dotenv": "^17.2.1",
+    "tronweb": "^6.0.3"
+  }
+}
